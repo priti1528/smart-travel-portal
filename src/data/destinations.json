@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1, "name": "Goa", "location": "Goa, India", "category": "Beach",
+    "image": "https://loremflickr.com/600/400/goa,beach?lock=1",
+    "shortDescription": "Golden beaches, lively nightlife and Portuguese heritage.",
+    "description": "Goa is India's smallest state and its most relaxed holiday spot. North Goa is known for busy beaches, beach shacks and nightlife, while South Goa is calmer with quiet sands and resorts. Old Goa and Fontainhas show the Portuguese influence through churches, colourful houses and local food.",
+    "price": 15000, "rating": 4.6, "featured": true,
+    "emoji": "🏖️", "color": "linear-gradient(135deg,#00b4db,#0083b0)",
+    "attractions": [
+      { "name": "Baga and Calangute Beaches", "text": "Popular beaches with water sports, shacks and evening music." },
+      { "name": "Basilica of Bom Jesus", "text": "A UNESCO World Heritage church in Old Goa." },
+      { "name": "Fort Aguada", "text": "A 17th century Portuguese fort with sea views and a lighthouse." },
+      { "name": "Palolem Beach", "text": "A calm crescent beach in South Goa, good for relaxing." }
+    ],
+    "bestTime": { "months": "November to February", "season": "Winter (dry and pleasant)", "tip": "Avoid June to September if you want beach time, as the monsoon brings heavy rain." },
+    "budget": { "stay": 6000, "food": 3500, "transport": 2500, "activities": 3000 },
+    "travelInfo": {
+      "idealDuration": "3 to 5 days", "nearestAirport": "Manohar International Airport (Mopa) and Dabolim Airport",
+      "nearestRailway": "Madgaon (Margao) Junction", "languages": "Konkani, Marathi, Hindi, English",
+      "currency": "Indian Rupee (₹)", "gettingAround": "Rent a scooter or use taxis. Local buses connect main towns."
+    }
+  },
+  {
+    "id": 2, "name": "Manali", "location": "Himachal Pradesh, India", "category": "Mountain",
+    "image": "https://loremflickr.com/600/400/manali,mountain?lock=2",
+    "shortDescription": "Snow peaks, adventure sports and peaceful pine valleys.",
+    "description": "Manali is a hill town in the Beas River valley, surrounded by snow-covered Himalayan peaks and deodar forests. It is a base for trekking, skiing, paragliding and river rafting, and a starting point for trips to Solang Valley and the high mountain passes.",
+    "price": 18000, "rating": 4.7, "featured": true,
+    "emoji": "🏔️", "color": "linear-gradient(135deg,#667eea,#764ba2)",
+    "attractions": [
+      { "name": "Solang Valley", "text": "Paragliding, zorbing and skiing in winter." },
+      { "name": "Hadimba Temple", "text": "An old wooden temple set inside a cedar forest." },
+      { "name": "Old Manali", "text": "Cafes, riverside walks and a relaxed village feel." },
+      { "name": "Atal Tunnel and Sissu", "text": "A high-altitude tunnel route leading to snowy Lahaul valley." }
+    ],
+    "bestTime": { "months": "March to June, and December to February", "season": "Summer for sightseeing, winter for snow", "tip": "Roads can close after heavy snow or rain, so check conditions before you travel." },
+    "budget": { "stay": 7000, "food": 4000, "transport": 4000, "activities": 3000 },
+    "travelInfo": {
+      "idealDuration": "5 to 6 days", "nearestAirport": "Kullu–Manali Airport (Bhuntar)",
+      "nearestRailway": "Chandigarh is the main railhead, about 280 km away", "languages": "Hindi, Pahari, English",
+      "currency": "Indian Rupee (₹)", "gettingAround": "Local taxis and shared cabs. Some sightseeing points need a taxi."
+    }
+  },
+  {
+    "id": 3, "name": "Jaipur", "location": "Rajasthan, India", "category": "Heritage",
+    "image": "https://loremflickr.com/600/400/jaipur,palace?lock=3",
+    "shortDescription": "The Pink City of royal forts, palaces and bazaars.",
+    "description": "Jaipur is the capital of Rajasthan and part of India's Golden Triangle. Its old city has pink-coloured buildings, grand palaces and busy bazaars selling textiles, jewellery and handicrafts. Hill forts around the city show the history of the Rajput rulers.",
+    "price": 12000, "rating": 4.5, "featured": true,
+    "emoji": "🏰", "color": "linear-gradient(135deg,#f7971e,#ffd200)",
+    "attractions": [
+      { "name": "Amber Fort", "text": "A hilltop fort-palace with mirror work and courtyards." },
+      { "name": "City Palace", "text": "A royal complex with museums and the royal family's residence." },
+      { "name": "Hawa Mahal", "text": "The famous honeycomb facade known as the Palace of Winds." },
+      { "name": "Jantar Mantar", "text": "A collection of astronomical instruments built in the 18th century." }
+    ],
+    "bestTime": { "months": "October to March", "season": "Winter (cool and comfortable)", "tip": "Summers are very hot, so start sightseeing early in the morning." },
+    "budget": { "stay": 5000, "food": 3000, "transport": 2500, "activities": 1500 },
+    "travelInfo": {
+      "idealDuration": "2 to 3 days", "nearestAirport": "Jaipur International Airport",
+      "nearestRailway": "Jaipur Junction", "languages": "Hindi, Rajasthani, English",
+      "currency": "Indian Rupee (₹)", "gettingAround": "Autos, app-based cabs and hired cars with a driver."
+    }
+  },
+  {
+    "id": 4, "name": "Paris", "location": "Île-de-France, France", "category": "City",
+    "image": "https://loremflickr.com/600/400/paris,eiffel?lock=4",
+    "shortDescription": "Art, cafes, fashion and the iconic Eiffel Tower.",
+    "description": "Paris is the capital of France and one of the most visited cities in the world. It is known for world-class museums, riverside walks along the Seine, historic architecture, fashion and a strong cafe and food culture.",
+    "price": 95000, "rating": 4.8, "featured": false,
+    "emoji": "🗼", "color": "linear-gradient(135deg,#ee9ca7,#ffdde1)",
+    "attractions": [
+      { "name": "Eiffel Tower", "text": "The city's best-known landmark, with views from the top." },
+      { "name": "Louvre Museum", "text": "Home to the Mona Lisa and thousands of other artworks." },
+      { "name": "Notre-Dame and Île de la Cité", "text": "Gothic architecture on an island in the Seine." },
+      { "name": "Montmartre", "text": "A hilltop neighbourhood with artists' squares and Sacré-Cœur." }
+    ],
+    "bestTime": { "months": "April to June, and September to October", "season": "Spring and early autumn", "tip": "Book museum tickets online in advance to avoid long queues." },
+    "budget": { "stay": 38000, "food": 20000, "transport": 17000, "activities": 20000 },
+    "travelInfo": {
+      "idealDuration": "5 to 6 days", "nearestAirport": "Charles de Gaulle (CDG) and Orly (ORY)",
+      "nearestRailway": "Gare du Nord and other major Paris stations", "languages": "French (English is widely understood in tourist areas)",
+      "currency": "Euro (€)", "gettingAround": "Metro, RER trains and buses. Indian travellers need a Schengen visa."
+    }
+  },
+  {
+    "id": 5, "name": "Bali", "location": "Bali, Indonesia", "category": "Beach",
+    "image": "https://loremflickr.com/600/400/bali,temple?lock=5",
+    "shortDescription": "Tropical temples, rice terraces and great surf spots.",
+    "description": "Bali is an Indonesian island known for its Hindu temples, green rice terraces, volcanoes and beaches. Ubud is the cultural centre, while Seminyak, Kuta and Uluwatu offer beach clubs, surfing and sunset views.",
+    "price": 60000, "rating": 4.7, "featured": false,
+    "emoji": "🌴", "color": "linear-gradient(135deg,#11998e,#38ef7d)",
+    "attractions": [
+      { "name": "Tegallalang Rice Terraces", "text": "Layered green paddy fields near Ubud." },
+      { "name": "Uluwatu Temple", "text": "A clifftop sea temple famous for sunsets." },
+      { "name": "Ubud Monkey Forest", "text": "A forest sanctuary with temples and monkeys." },
+      { "name": "Nusa Penida", "text": "A nearby island with dramatic cliffs and clear water." }
+    ],
+    "bestTime": { "months": "April to October", "season": "Dry season", "tip": "November to March is the wetter season, but it is cheaper and less crowded." },
+    "budget": { "stay": 25000, "food": 12000, "transport": 10000, "activities": 13000 },
+    "travelInfo": {
+      "idealDuration": "5 to 7 days", "nearestAirport": "Ngurah Rai International Airport (Denpasar)",
+      "nearestRailway": "Not available (Bali has no passenger railway)", "languages": "Indonesian, Balinese, English",
+      "currency": "Indonesian Rupiah (IDR)", "gettingAround": "Private driver, scooter rental or app-based taxis. Check current visa rules before travel."
+    }
+  },
+  {
+    "id": 6, "name": "Kerala", "location": "Kerala, India", "category": "Nature",
+    "image": "https://loremflickr.com/600/400/kerala,backwaters?lock=6",
+    "shortDescription": "Peaceful backwaters, houseboats and green tea gardens.",
+    "description": "Kerala is a southern Indian state with a long coastline, calm backwaters, hill stations and spice plantations. A houseboat stay in Alleppey, tea gardens in Munnar and Ayurveda wellness centres are its main attractions.",
+    "price": 16000, "rating": 4.6, "featured": false,
+    "emoji": "🛶", "color": "linear-gradient(135deg,#56ab2f,#a8e063)",
+    "attractions": [
+      { "name": "Alleppey Backwaters", "text": "Houseboat cruises through quiet canals and villages." },
+      { "name": "Munnar", "text": "Rolling tea estates and cool hill views." },
+      { "name": "Kovalam Beach", "text": "A crescent-shaped beach with a lighthouse." },
+      { "name": "Periyar Wildlife Sanctuary", "text": "Boat safaris and forest walks around Thekkady." }
+    ],
+    "bestTime": { "months": "September to March", "season": "Post-monsoon and winter", "tip": "June to August brings heavy rain, which suits Ayurveda treatments but not sightseeing." },
+    "budget": { "stay": 7000, "food": 4000, "transport": 2500, "activities": 2500 },
+    "travelInfo": {
+      "idealDuration": "5 to 6 days", "nearestAirport": "Cochin International (COK) and Thiruvananthapuram (TRV)",
+      "nearestRailway": "Ernakulam Junction and Alappuzha", "languages": "Malayalam, English",
+      "currency": "Indian Rupee (₹)", "gettingAround": "Hired cars between towns, local ferries on the backwaters."
+    }
+  },
+    {
+    "id": 7, "name": "Udaipur", "location": "Rajasthan, India", "category": "Heritage",
+    "image": "https://loremflickr.com/600/400/udaipur,lake?lock=7",
+    "shortDescription": "The City of Lakes, with palaces and sunset boat rides.",
+    "description": "Udaipur is a lakeside city in Rajasthan known for its white marble palaces, calm lakes and old-town lanes. It is a popular choice for couples and for travelers who want a quieter heritage trip.",
+    "price": 14000, "rating": 4.7, "featured": false,
+    "emoji": "🏯", "color": "linear-gradient(135deg,#ff9966,#ff5e62)",
+    "attractions": [
+      { "name": "City Palace", "text": "A grand palace complex overlooking Lake Pichola." },
+      { "name": "Lake Pichola Boat Ride", "text": "A sunset ride past island palaces." },
+      { "name": "Saheliyon Ki Bari", "text": "A garden with fountains and lotus pools." },
+      { "name": "Jagdish Temple", "text": "An old Indo-Aryan style temple in the city centre." }
+    ],
+    "bestTime": { "months": "October to March", "season": "Winter (cool and pleasant)", "tip": "Book lake-view hotels early for December and January." },
+    "budget": { "stay": 5500, "food": 3000, "transport": 2500, "activities": 1500 },
+    "travelInfo": {
+      "idealDuration": "2 to 3 days", "nearestAirport": "Maharana Pratap Airport (Dabok)",
+      "nearestRailway": "Udaipur City Railway Station", "languages": "Hindi, Mewari, English",
+      "currency": "Indian Rupee (₹)", "gettingAround": "Autos, app-based cabs and walking in the old city."
+    }
+  }
+]

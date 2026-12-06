@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1, "title": "Goa Beach Escape", "destination": "Goa", "days": 4, "nights": 3, "price": 14999,
+    "image": "https://loremflickr.com/600/400/goa,sea?lock=11",
+    "highlights": ["North and South Goa beaches", "Old Goa churches and Fort Aguada", "Free time for water sports"],
+    "includes": ["Hotel", "Breakfast", "Airport Transfer", "Sightseeing"],
+    "itinerary": [
+      "Arrival, hotel check-in and an evening at Baga Beach",
+      "Old Goa churches, Fort Aguada and Panjim city",
+      "South Goa tour with Palolem Beach",
+      "Free morning and departure"
+    ],
+    "emoji": "🏖️", "color": "linear-gradient(135deg,#00b4db,#0083b0)"
+  },
+  {
+    "id": 2, "title": "Manali Snow Adventure", "destination": "Manali", "days": 6, "nights": 5, "price": 21999,
+    "image": "https://loremflickr.com/600/400/manali,snow?lock=12",
+    "highlights": ["Solang Valley adventure activities", "Atal Tunnel and Sissu valley", "Old Manali cafes and Hadimba Temple"],
+    "includes": ["Hotel", "Meals", "Cab", "Adventure Activities"],
+    "itinerary": [
+      "Arrival in Manali and a walk on Mall Road",
+      "Hadimba Temple and Old Manali",
+      "Solang Valley with paragliding or snow activities",
+      "Atal Tunnel and Sissu valley",
+      "Local markets and free time",
+      "Breakfast and departure"
+    ],
+    "emoji": "🏔️", "color": "linear-gradient(135deg,#667eea,#764ba2)"
+  },
+  {
+    "id": 3, "title": "Royal Rajasthan Tour", "destination": "Jaipur", "days": 5, "nights": 4, "price": 17999,
+    "image": "https://loremflickr.com/600/400/rajasthan,fort?lock=13",
+    "highlights": ["Amber Fort visit", "Hawa Mahal and City Palace", "Stay in a heritage hotel"],
+    "includes": ["Heritage Stay", "Breakfast", "Guide", "Fort Entry"],
+    "itinerary": [
+      "Arrival and evening at Hawa Mahal and the old bazaars",
+      "Amber Fort with a guided tour",
+      "City Palace and Jantar Mantar",
+      "Shopping for textiles and handicrafts, cultural evening",
+      "Breakfast and departure"
+    ],
+    "emoji": "🏰", "color": "linear-gradient(135deg,#f7971e,#ffd200)"
+  },
+  {
+    "id": 4, "title": "Kerala Backwaters", "destination": "Kerala", "days": 5, "nights": 4, "price": 19999,
+    "image": "https://loremflickr.com/600/400/kerala,houseboat?lock=14",
+    "highlights": ["Overnight houseboat stay", "Munnar tea gardens", "Ayurveda spa session"],
+    "includes": ["Houseboat Stay", "All Meals", "Ayurveda Spa", "Transfers"],
+    "itinerary": [
+      "Arrival in Kochi and Fort Kochi sightseeing",
+      "Drive to Munnar and visit tea estates",
+      "Periyar wildlife boat ride and spice plantation",
+      "Alleppey houseboat cruise with an overnight stay",
+      "Breakfast and departure"
+    ],
+    "emoji": "🛶", "color": "linear-gradient(135deg,#56ab2f,#a8e063)"
+  },
+  {
+    "id": 5, "title": "Bali Honeymoon Special", "destination": "Bali", "days": 7, "nights": 6, "price": 69999,
+    "image": "https://loremflickr.com/600/400/bali,beach?lock=15",
+    "highlights": ["Candlelight dinner", "Uluwatu sunset and Ubud rice terraces", "Nusa Penida island trip"],
+    "includes": ["Resort", "Breakfast", "Candlelight Dinner", "Flights"],
+    "itinerary": [
+      "Arrival and check-in at a Seminyak resort",
+      "Uluwatu Temple and sunset",
+      "Ubud and the Tegallalang rice terraces",
+      "Monkey Forest and local art villages",
+      "Nusa Penida island day trip",
+      "Beach time, spa and candlelight dinner",
+      "Breakfast and departure"
+    ],
+    "emoji": "🌴", "color": "linear-gradient(135deg,#11998e,#38ef7d)"
+  },
+  {
+    "id": 6, "title": "Paris City Break", "destination": "Paris", "days": 6, "nights": 5, "price": 99999,
+    "image": "https://loremflickr.com/600/400/paris,city?lock=16",
+    "highlights": ["Eiffel Tower visit", "Louvre Museum pass", "Seine river walk and Montmartre"],
+    "includes": ["Hotel", "Breakfast", "Museum Pass", "Flights"],
+    "itinerary": [
+      "Arrival and an evening walk along the Seine",
+      "Eiffel Tower and Champ de Mars",
+      "Louvre Museum with the museum pass",
+      "Montmartre and Sacré-Cœur",
+      "Versailles day trip or a free day",
+      "Breakfast and departure"
+    ],
+    "emoji": "🗼", "color": "linear-gradient(135deg,#ee9ca7,#ffdde1)"
+  },
+    {
+    "id": 7, "title": "Udaipur Lake City Tour", "destination": "Udaipur", "days": 4, "nights": 3, "price": 16999,
+    "image": "https://loremflickr.com/600/400/udaipur,palace?lock=17",
+    "highlights": ["Lake Pichola sunset boat ride", "City Palace visit", "Stay near the lake"],
+    "includes": ["Lake View Hotel", "Breakfast", "Boat Ride", "Sightseeing"],
+    "itinerary": [
+      "Arrival and an evening at the lake ghats",
+      "City Palace and Jagdish Temple",
+      "Saheliyon Ki Bari and a Lake Pichola boat ride",
+      "Breakfast and departure"
+    ],
+    "emoji": "🏯", "color": "linear-gradient(135deg,#ff9966,#ff5e62)"
+  }
+]
